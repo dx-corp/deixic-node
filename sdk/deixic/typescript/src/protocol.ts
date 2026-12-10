@@ -6928,6 +6928,9 @@ export const DeixicPublicService: GenService<{
 
 
 // SDK compatibility aliases
+// Hand-written aliases appended to the generated public protocol module.
+// scripts/contracts/generate-public-sdk.py writes src/protocol.ts as the
+// protoc-gen-es output for proto/deixicpublic/v1/sdk.proto followed by this file.
 
 export { Scope as ConsoleQuery };
 
