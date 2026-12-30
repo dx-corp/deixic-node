@@ -3,11 +3,11 @@
   "projection": "deixic-node",
   "projectionSchemaVersion": 1,
   "sourceRepository": "dx-corp/mono",
-  "sourceSha": "69dcebf219e922330cbbfb64e005707fd89ad28a",
+  "sourceSha": "a155a810c8397afb1eaaa6fa7fd07675ecd9bbce",
   "destinationRepository": "dx-corp/deixic-node",
-  "priorProjectedBase": "7dc9b5fc3fdf22689cc1ee723424d1d3b07573d6",
+  "priorProjectedBase": "11aa1384395c05984533ccfc5e6c06c17b1f2765",
   "definitionDigest": "1984dfa11c2bd95dd871179573e2ab3783be7a6af86d9bf3cd0d1a3f10b15b86",
   "toolDigest": "010dd7c7d8b3e3dd86ec71915d672e42a14ae66f",
-  "contentDigest": "fcace1115318af254f33aa49ac7bb3c25159aec89d03639daafc421dd0d6ad8f",
+  "contentDigest": "84040e55cfe15188796c298585f23e77336a111cc217f114d6217b3e59894ee4",
   "publicationEligible": true
 }
